@@ -1064,6 +1064,7 @@ const WelcomePage = () => {
                     <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
                     Live Data
                   </div>
+
                 </div>
                 
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
